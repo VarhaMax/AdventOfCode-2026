@@ -27,7 +27,7 @@ with open("input.txt", "r") as file:
 found_answers = {0}
 pending = [0]
 
-while pending:
+while pending: #BFS z odpovědí co jsme našli ze kterého se dostaneme an další čísla
     current = pending.pop()
 
     for button in data:

@@ -86,9 +86,10 @@ print(total)
 #nejvíc otravná ulhoa co jsem dělal, konečně je to over
 #musim se učit na fyziku a místo toho dělam ts
 
-
 #addition -> subtract the number from both the intervals, keep order
 #subtraction -> swap the numbers in the intervals, and then subtract both the intervals from the number
 #for a condition -> we run only on inputs in interval below the threshold
 #then we keep only numbers that don't fit the interval, and then we run the same function on the numbers that fit the interval
 #Merging intervals -> (440-459), (460-480) -> (440-480)
+
+#Delší vysvětlení není potřeba, řádek 89-93 popisuje jak celý kód probíhá.

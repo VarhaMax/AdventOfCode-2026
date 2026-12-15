@@ -14,3 +14,5 @@ while(len(password) < int(start) + int(length)):
     password = print_seed(step, password)
     step += 1
 print(password[start-1:start-1+length])
+
+#V podstatě přesně použiju instrukce ze zadání, hodně jsem se naučil o slicingu skrz tuto úlohu.

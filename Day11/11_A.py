@@ -11,3 +11,5 @@ for i in range(len(data)):
         if eval(data[i][1].strip()) == True:
             exec(data[i][0].strip())
 print(acc)
+
+#Udělám si přímo acc variable, a jelikož je input v podstatě jen python code, tak ho můžu rovnou spustit.

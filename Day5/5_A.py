@@ -25,10 +25,9 @@ def get_operation(instruction,equation):
 with open("input.txt", "r") as file:
     data = file.read().replace("\n","").split(" ")
 
-starting_data = [a for a in data if (len(a) == 3 and a[1].isnumeric()) or a[2] == "-"]
-pos2_data = [e for e in data if (len(e) != 6)]
+starting_data = [a for a in data if (len(a) == 3 and a[1].isnumeric()) or a[2] == "-"] #First number can only be a number, not an operation
+pos2_data = [e for e in data if (len(e) != 6)] #Second slot can't be backspace or conversion since that wouldn't get me to 3 digits.
 data.append("") #Allow for the 3rd slot to be empty
-#108 possible combinations, really easily brute forceable. Code still works even with larger inputs. Limit to number of inputs is 38, so this puzzle is made for brute forcing
 perms = []
 found_answers = set()
 

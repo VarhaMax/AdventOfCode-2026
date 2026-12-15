@@ -32,7 +32,4 @@ while len(paths) != 1:
     out_layer = []
 print(paths)
 
-
-#47,30 - 1
-#29, 59 - 2
-#56, 35 - 3
+#Vezmeme celej čtverec, vlastně má vrstvy, vždycky nějaké vnitřní, a jednu venkovní. Venkovní vždy odřežu a pak se dostanu ke středu

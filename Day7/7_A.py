@@ -40,3 +40,5 @@ for line in data:
 
 print(get_coords("SHOVEL"))
 print(instructions)
+
+#Check documentation for explanation
