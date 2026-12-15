@@ -40,3 +40,4 @@ for row in range(len(map)):
 
 print(sum)
 
+#Check documentation for explanation
